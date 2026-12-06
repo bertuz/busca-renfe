@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* Brand tokens copied from the renfe.com :root custom properties (rv-* variables). */
+@theme {
+  --color-brand-900: #3d0432;
+  --color-brand-800: #5b064b;
+  --color-brand-700: #81005e;
+  --color-brand-600: #9f0074;
+  --color-brand-500: #a04584;
+  --color-brand-100: #efe6ee;
+  --color-brand-50: #faf1f9;
+  --color-crimson: #d62d61;
+  --color-ocean: #1c537f;
+  --color-eco: #44846b;
+
+  --color-ink: #0d0f12;
+  --color-ink-soft: #40474e;
+  --color-ink-muted: #6a6e73;
+  --color-line: #e5ecf1;
+  --color-line-strong: #8e99a4;
+  --color-surface: #f1f2f8;
+  --color-focus: #1f69c7;
+
+  --font-sans: var(--font-figtree), "Helvetica", sans-serif;
+
+}
+
+@utility bg-brand-gradient {
+  background-image: linear-gradient(90deg, #d82030 0%, #880063 40%, #880063 60%, #19588b 100%);
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
