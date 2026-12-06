@@ -90,6 +90,11 @@ pnpm build
 
 Import the repository in Vercel. No environment variables are required.
 
+Usage and performance are measured with [Vercel Web Analytics](https://vercel.com/docs/analytics) and
+[Speed Insights](https://vercel.com/docs/speed-insights) (cookieless, so no consent banner is needed).
+Enable both in the project dashboard (**Analytics** and **Speed Insights** tabs); the scripts only send data
+from deployments on Vercel, not from `pnpm dev`.
+
 ## Known limits
 
 - Renfe can change any of these private endpoints without notice. The unit tests pin the contract that was
