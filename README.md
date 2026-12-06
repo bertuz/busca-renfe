@@ -102,3 +102,21 @@ from deployments on Vercel, not from `pnpm dev`.
 - For departures served by the new sales system, travelers and options must be entered again on renfe.com.
 - Prices for those dates need the new calendar API (`api.rsv.renfe.com/.../journey-search/calendar`, bearer
   token plus API key); it is not integrated yet.
+
+## License
+
+Copyright (C) 2026 Matteo Bertamini
+
+This program is free software: you can redistribute it and/or modify it under the terms of the
+[GNU Affero General Public License](LICENSE) as published by the Free Software Foundation, either version 3
+of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public
+License for more details.
+
+If you run a modified version of this program as a network service, the AGPL requires you to offer its
+source code to the users of that service.
+
+"Renfe" is a trademark of its owner. This project is not affiliated with or endorsed by Renfe; the license
+covers this code only and grants no rights on that trademark.
